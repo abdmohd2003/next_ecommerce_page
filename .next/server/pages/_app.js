@@ -1,0 +1,156 @@
+/*
+ * ATTENTION: An "eval-source-map" devtool has been used.
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file with attached SourceMaps in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+(() => {
+var exports = {};
+exports.id = "pages/_app";
+exports.ids = ["pages/_app"];
+exports.modules = {
+
+/***/ "./components/Navbar.tsx":
+/*!*******************************!*\
+  !*** ./components/Navbar.tsx ***!
+  \*******************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (/* binding */ Navbar)\n/* harmony export */ });\n/* harmony import */ var react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react/jsx-dev-runtime */ \"react/jsx-dev-runtime\");\n/* harmony import */ var react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var next_link__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! next/link */ \"./node_modules/next/link.js\");\n/* harmony import */ var next_link__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(next_link__WEBPACK_IMPORTED_MODULE_1__);\n/* harmony import */ var next_router__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! next/router */ \"./node_modules/next/router.js\");\n/* harmony import */ var next_router__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(next_router__WEBPACK_IMPORTED_MODULE_2__);\n/* harmony import */ var _context_CartContext__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @/context/CartContext */ \"./context/CartContext.tsx\");\n\n\n\n\nconst navLinks = [\n    {\n        href: \"/\",\n        label: \"Home\"\n    },\n    {\n        href: \"/products\",\n        label: \"Product List\"\n    },\n    {\n        href: \"/about\",\n        label: \"About Us\"\n    },\n    {\n        href: \"/contact\",\n        label: \"Contact Us\"\n    },\n    {\n        href: \"/cart\",\n        label: \"Cart\"\n    }\n];\nfunction Navbar() {\n    const router = (0,next_router__WEBPACK_IMPORTED_MODULE_2__.useRouter)();\n    const { totalItems } = (0,_context_CartContext__WEBPACK_IMPORTED_MODULE_3__.useCart)();\n    return /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(\"header\", {\n        className: \"sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-md shadow-sm\",\n        children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(\"nav\", {\n            className: \"mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8\",\n            children: [\n                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)((next_link__WEBPACK_IMPORTED_MODULE_1___default()), {\n                    href: \"/\",\n                    className: \"font-display text-xl font-bold tracking-tight text-slate-900\",\n                    children: [\n                        \"Shop\",\n                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(\"span\", {\n                            className: \"text-brand-500\",\n                            children: \".\"\n                        }, void 0, false, {\n                            fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\components\\\\Navbar.tsx\",\n                            lineNumber: 24,\n                            columnNumber: 15\n                        }, this)\n                    ]\n                }, void 0, true, {\n                    fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\components\\\\Navbar.tsx\",\n                    lineNumber: 20,\n                    columnNumber: 9\n                }, this),\n                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(\"ul\", {\n                    className: \"flex items-center gap-1 sm:gap-2\",\n                    children: navLinks.map(({ href, label })=>{\n                        const isCart = href === \"/cart\";\n                        const isActive = router.pathname === href;\n                        return /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(\"li\", {\n                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)((next_link__WEBPACK_IMPORTED_MODULE_1___default()), {\n                                href: href,\n                                className: `relative rounded-lg px-3 py-2 text-sm font-medium transition-colors sm:px-4 ${isActive ? \"bg-brand-50 text-brand-700\" : \"text-slate-600 hover:bg-slate-100 hover:text-slate-900\"}`,\n                                children: [\n                                    label,\n                                    isCart && totalItems > 0 && /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(\"span\", {\n                                        className: \"absolute -right-0.5 -top-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-brand-500 px-1 text-[10px] font-bold text-white\",\n                                        children: totalItems > 99 ? \"99+\" : totalItems\n                                    }, void 0, false, {\n                                        fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\components\\\\Navbar.tsx\",\n                                        lineNumber: 42,\n                                        columnNumber: 21\n                                    }, this)\n                                ]\n                            }, void 0, true, {\n                                fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\components\\\\Navbar.tsx\",\n                                lineNumber: 32,\n                                columnNumber: 17\n                            }, this)\n                        }, href, false, {\n                            fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\components\\\\Navbar.tsx\",\n                            lineNumber: 31,\n                            columnNumber: 15\n                        }, this);\n                    })\n                }, void 0, false, {\n                    fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\components\\\\Navbar.tsx\",\n                    lineNumber: 26,\n                    columnNumber: 9\n                }, this)\n            ]\n        }, void 0, true, {\n            fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\components\\\\Navbar.tsx\",\n            lineNumber: 19,\n            columnNumber: 7\n        }, this)\n    }, void 0, false, {\n        fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\components\\\\Navbar.tsx\",\n        lineNumber: 18,\n        columnNumber: 5\n    }, this);\n}\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiLi9jb21wb25lbnRzL05hdmJhci50c3giLCJtYXBwaW5ncyI6Ijs7Ozs7Ozs7Ozs7O0FBQTZCO0FBQ1c7QUFDUTtBQUVoRCxNQUFNRyxXQUFXO0lBQ2Y7UUFBRUMsTUFBTTtRQUFLQyxPQUFPO0lBQU87SUFDM0I7UUFBRUQsTUFBTTtRQUFhQyxPQUFPO0lBQWU7SUFDM0M7UUFBRUQsTUFBTTtRQUFVQyxPQUFPO0lBQVc7SUFDcEM7UUFBRUQsTUFBTTtRQUFZQyxPQUFPO0lBQWE7SUFDeEM7UUFBRUQsTUFBTTtRQUFTQyxPQUFPO0lBQU87Q0FDaEM7QUFFYyxTQUFTQztJQUN0QixNQUFNQyxTQUFTTixzREFBU0E7SUFDeEIsTUFBTSxFQUFFTyxVQUFVLEVBQUUsR0FBR04sNkRBQU9BO0lBRTlCLHFCQUNFLDhEQUFDTztRQUFPQyxXQUFVO2tCQUNoQiw0RUFBQ0M7WUFBSUQsV0FBVTs7OEJBQ2IsOERBQUNWLGtEQUFJQTtvQkFDSEksTUFBSztvQkFDTE0sV0FBVTs7d0JBQ1g7c0NBQ0ssOERBQUNFOzRCQUFLRixXQUFVO3NDQUFpQjs7Ozs7Ozs7Ozs7OzhCQUV2Qyw4REFBQ0c7b0JBQUdILFdBQVU7OEJBQ1hQLFNBQVNXLEdBQUcsQ0FBQyxDQUFDLEVBQUVWLElBQUksRUFBRUMsS0FBSyxFQUFFO3dCQUM1QixNQUFNVSxTQUFTWCxTQUFTO3dCQUN4QixNQUFNWSxXQUFXVCxPQUFPVSxRQUFRLEtBQUtiO3dCQUNyQyxxQkFDRSw4REFBQ2M7c0NBQ0MsNEVBQUNsQixrREFBSUE7Z0NBQ0hJLE1BQU1BO2dDQUNOTSxXQUFXLENBQUMsNEVBQTRFLEVBQ3RGTSxXQUNJLCtCQUNBLHlEQUNMLENBQUM7O29DQUVEWDtvQ0FDQVUsVUFBVVAsYUFBYSxtQkFDdEIsOERBQUNJO3dDQUFLRixXQUFVO2tEQUNiRixhQUFhLEtBQUssUUFBUUE7Ozs7Ozs7Ozs7OzsyQkFaMUJKOzs7OztvQkFrQmI7Ozs7Ozs7Ozs7Ozs7Ozs7O0FBS1YiLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly9lY29tbWVyY2UtcGFnZXMvLi9jb21wb25lbnRzL05hdmJhci50c3g/MWI4MyJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgTGluayBmcm9tIFwibmV4dC9saW5rXCI7XHJcbmltcG9ydCB7IHVzZVJvdXRlciB9IGZyb20gXCJuZXh0L3JvdXRlclwiO1xyXG5pbXBvcnQgeyB1c2VDYXJ0IH0gZnJvbSBcIkAvY29udGV4dC9DYXJ0Q29udGV4dFwiO1xyXG5cclxuY29uc3QgbmF2TGlua3MgPSBbXHJcbiAgeyBocmVmOiBcIi9cIiwgbGFiZWw6IFwiSG9tZVwiIH0sXHJcbiAgeyBocmVmOiBcIi9wcm9kdWN0c1wiLCBsYWJlbDogXCJQcm9kdWN0IExpc3RcIiB9LFxyXG4gIHsgaHJlZjogXCIvYWJvdXRcIiwgbGFiZWw6IFwiQWJvdXQgVXNcIiB9LFxyXG4gIHsgaHJlZjogXCIvY29udGFjdFwiLCBsYWJlbDogXCJDb250YWN0IFVzXCIgfSxcclxuICB7IGhyZWY6IFwiL2NhcnRcIiwgbGFiZWw6IFwiQ2FydFwiIH0sXHJcbl07XHJcblxyXG5leHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBOYXZiYXIoKSB7XHJcbiAgY29uc3Qgcm91dGVyID0gdXNlUm91dGVyKCk7XHJcbiAgY29uc3QgeyB0b3RhbEl0ZW1zIH0gPSB1c2VDYXJ0KCk7XHJcblxyXG4gIHJldHVybiAoXHJcbiAgICA8aGVhZGVyIGNsYXNzTmFtZT1cInN0aWNreSB0b3AtMCB6LTUwIGJvcmRlci1iIGJvcmRlci1zbGF0ZS0yMDAvODAgYmctd2hpdGUvOTAgYmFja2Ryb3AtYmx1ci1tZCBzaGFkb3ctc21cIj5cclxuICAgICAgPG5hdiBjbGFzc05hbWU9XCJteC1hdXRvIGZsZXggaC0xNiBtYXgtdy03eGwgaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBweC00IHNtOnB4LTYgbGc6cHgtOFwiPlxyXG4gICAgICAgIDxMaW5rXHJcbiAgICAgICAgICBocmVmPVwiL1wiXHJcbiAgICAgICAgICBjbGFzc05hbWU9XCJmb250LWRpc3BsYXkgdGV4dC14bCBmb250LWJvbGQgdHJhY2tpbmctdGlnaHQgdGV4dC1zbGF0ZS05MDBcIlxyXG4gICAgICAgID5cclxuICAgICAgICAgIFNob3A8c3BhbiBjbGFzc05hbWU9XCJ0ZXh0LWJyYW5kLTUwMFwiPi48L3NwYW4+XHJcbiAgICAgICAgPC9MaW5rPlxyXG4gICAgICAgIDx1bCBjbGFzc05hbWU9XCJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMSBzbTpnYXAtMlwiPlxyXG4gICAgICAgICAge25hdkxpbmtzLm1hcCgoeyBocmVmLCBsYWJlbCB9KSA9PiB7XHJcbiAgICAgICAgICAgIGNvbnN0IGlzQ2FydCA9IGhyZWYgPT09IFwiL2NhcnRcIjtcclxuICAgICAgICAgICAgY29uc3QgaXNBY3RpdmUgPSByb3V0ZXIucGF0aG5hbWUgPT09IGhyZWY7XHJcbiAgICAgICAgICAgIHJldHVybiAoXHJcbiAgICAgICAgICAgICAgPGxpIGtleT17aHJlZn0+XHJcbiAgICAgICAgICAgICAgICA8TGlua1xyXG4gICAgICAgICAgICAgICAgICBocmVmPXtocmVmfVxyXG4gICAgICAgICAgICAgICAgICBjbGFzc05hbWU9e2ByZWxhdGl2ZSByb3VuZGVkLWxnIHB4LTMgcHktMiB0ZXh0LXNtIGZvbnQtbWVkaXVtIHRyYW5zaXRpb24tY29sb3JzIHNtOnB4LTQgJHtcclxuICAgICAgICAgICAgICAgICAgICBpc0FjdGl2ZVxyXG4gICAgICAgICAgICAgICAgICAgICAgPyBcImJnLWJyYW5kLTUwIHRleHQtYnJhbmQtNzAwXCJcclxuICAgICAgICAgICAgICAgICAgICAgIDogXCJ0ZXh0LXNsYXRlLTYwMCBob3ZlcjpiZy1zbGF0ZS0xMDAgaG92ZXI6dGV4dC1zbGF0ZS05MDBcIlxyXG4gICAgICAgICAgICAgICAgICB9YH1cclxuICAgICAgICAgICAgICAgID5cclxuICAgICAgICAgICAgICAgICAge2xhYmVsfVxyXG4gICAgICAgICAgICAgICAgICB7aXNDYXJ0ICYmIHRvdGFsSXRlbXMgPiAwICYmIChcclxuICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9XCJhYnNvbHV0ZSAtcmlnaHQtMC41IC10b3AtMC41IGZsZXggaC00IG1pbi13LTQgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQtZnVsbCBiZy1icmFuZC01MDAgcHgtMSB0ZXh0LVsxMHB4XSBmb250LWJvbGQgdGV4dC13aGl0ZVwiPlxyXG4gICAgICAgICAgICAgICAgICAgICAge3RvdGFsSXRlbXMgPiA5OSA/IFwiOTkrXCIgOiB0b3RhbEl0ZW1zfVxyXG4gICAgICAgICAgICAgICAgICAgIDwvc3Bhbj5cclxuICAgICAgICAgICAgICAgICAgKX1cclxuICAgICAgICAgICAgICAgIDwvTGluaz5cclxuICAgICAgICAgICAgICA8L2xpPlxyXG4gICAgICAgICAgICApO1xyXG4gICAgICAgICAgfSl9XHJcbiAgICAgICAgPC91bD5cclxuICAgICAgPC9uYXY+XHJcbiAgICA8L2hlYWRlcj5cclxuICApO1xyXG59XHJcbiJdLCJuYW1lcyI6WyJMaW5rIiwidXNlUm91dGVyIiwidXNlQ2FydCIsIm5hdkxpbmtzIiwiaHJlZiIsImxhYmVsIiwiTmF2YmFyIiwicm91dGVyIiwidG90YWxJdGVtcyIsImhlYWRlciIsImNsYXNzTmFtZSIsIm5hdiIsInNwYW4iLCJ1bCIsIm1hcCIsImlzQ2FydCIsImlzQWN0aXZlIiwicGF0aG5hbWUiLCJsaSJdLCJzb3VyY2VSb290IjoiIn0=\n//# sourceURL=webpack-internal:///./components/Navbar.tsx\n");
+
+/***/ }),
+
+/***/ "./context/CartContext.tsx":
+/*!*********************************!*\
+  !*** ./context/CartContext.tsx ***!
+  \*********************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   CartProvider: () => (/* binding */ CartProvider),\n/* harmony export */   useCart: () => (/* binding */ useCart)\n/* harmony export */ });\n/* harmony import */ var react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react/jsx-dev-runtime */ \"react/jsx-dev-runtime\");\n/* harmony import */ var react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! react */ \"react\");\n/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_1__);\n\n\nfunction cartReducer(state, action) {\n    switch(action.type){\n        case \"ADD\":\n            {\n                const existing = state.items.find((i)=>i.product.id === action.product.id);\n                const qty = action.quantity ?? 1;\n                if (existing) {\n                    return {\n                        items: state.items.map((i)=>i.product.id === action.product.id ? {\n                                ...i,\n                                quantity: i.quantity + qty\n                            } : i)\n                    };\n                }\n                return {\n                    items: [\n                        ...state.items,\n                        {\n                            product: action.product,\n                            quantity: qty\n                        }\n                    ]\n                };\n            }\n        case \"REMOVE_ONE\":\n            {\n                return {\n                    items: state.items.map((i)=>i.product.id === action.productId ? {\n                            ...i,\n                            quantity: i.quantity - 1\n                        } : i).filter((i)=>i.quantity > 0)\n                };\n            }\n        case \"REMOVE_ALL\":\n            return {\n                items: state.items.filter((i)=>i.product.id !== action.productId)\n            };\n        default:\n            return state;\n    }\n}\nconst CartContext = /*#__PURE__*/ (0,react__WEBPACK_IMPORTED_MODULE_1__.createContext)(null);\nfunction CartProvider({ children }) {\n    const [state, dispatch] = (0,react__WEBPACK_IMPORTED_MODULE_1__.useReducer)(cartReducer, {\n        items: []\n    });\n    const addToCart = (product, quantity = 1)=>dispatch({\n            type: \"ADD\",\n            product,\n            quantity\n        });\n    const removeOne = (productId)=>dispatch({\n            type: \"REMOVE_ONE\",\n            productId\n        });\n    const removeAll = (productId)=>dispatch({\n            type: \"REMOVE_ALL\",\n            productId\n        });\n    const totalItems = state.items.reduce((s, i)=>s + i.quantity, 0);\n    const totalPrice = state.items.reduce((s, i)=>s + i.product.price * i.quantity, 0);\n    return /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(CartContext.Provider, {\n        value: {\n            items: state.items,\n            addToCart,\n            removeOne,\n            removeAll,\n            totalItems,\n            totalPrice\n        },\n        children: children\n    }, void 0, false, {\n        fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\context\\\\CartContext.tsx\",\n        lineNumber: 72,\n        columnNumber: 5\n    }, this);\n}\nfunction useCart() {\n    const ctx = (0,react__WEBPACK_IMPORTED_MODULE_1__.useContext)(CartContext);\n    if (!ctx) throw new Error(\"useCart must be used within CartProvider\");\n    return ctx;\n}\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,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dGV4dC9DYXJ0Q29udGV4dC50c3g/YzMyMSJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgUmVhY3QsIHsgY3JlYXRlQ29udGV4dCwgdXNlQ29udGV4dCwgdXNlUmVkdWNlciwgUmVhY3ROb2RlIH0gZnJvbSBcInJlYWN0XCI7XHJcbmltcG9ydCB7IFByb2R1Y3QgfSBmcm9tIFwiQC9kYXRhL3Byb2R1Y3RzXCI7XHJcblxyXG5leHBvcnQgdHlwZSBDYXJ0SXRlbSA9IHsgcHJvZHVjdDogUHJvZHVjdDsgcXVhbnRpdHk6IG51bWJlciB9O1xyXG5cclxudHlwZSBDYXJ0U3RhdGUgPSB7IGl0ZW1zOiBDYXJ0SXRlbVtdIH07XHJcbnR5cGUgQWN0aW9uID1cclxuICB8IHsgdHlwZTogXCJBRERcIjsgcHJvZHVjdDogUHJvZHVjdDsgcXVhbnRpdHk/OiBudW1iZXIgfVxyXG4gIHwgeyB0eXBlOiBcIlJFTU9WRV9PTkVcIjsgcHJvZHVjdElkOiBzdHJpbmcgfVxyXG4gIHwgeyB0eXBlOiBcIlJFTU9WRV9BTExcIjsgcHJvZHVjdElkOiBzdHJpbmcgfTtcclxuXHJcbmZ1bmN0aW9uIGNhcnRSZWR1Y2VyKHN0YXRlOiBDYXJ0U3RhdGUsIGFjdGlvbjogQWN0aW9uKTogQ2FydFN0YXRlIHtcclxuICBzd2l0Y2ggKGFjdGlvbi50eXBlKSB7XHJcbiAgICBjYXNlIFwiQUREXCI6IHtcclxuICAgICAgY29uc3QgZXhpc3RpbmcgPSBzdGF0ZS5pdGVtcy5maW5kKChpKSA9PiBpLnByb2R1Y3QuaWQgPT09IGFjdGlvbi5wcm9kdWN0LmlkKTtcclxuICAgICAgY29uc3QgcXR5ID0gYWN0aW9uLnF1YW50aXR5ID8/IDE7XHJcbiAgICAgIGlmIChleGlzdGluZykge1xyXG4gICAgICAgIHJldHVybiB7XHJcbiAgICAgICAgICBpdGVtczogc3RhdGUuaXRlbXMubWFwKChpKSA9PlxyXG4gICAgICAgICAgICBpLnByb2R1Y3QuaWQgPT09IGFjdGlvbi5wcm9kdWN0LmlkXHJcbiAgICAgICAgICAgICAgPyB7IC4uLmksIHF1YW50aXR5OiBpLnF1YW50aXR5ICsgcXR5IH1cclxuICAgICAgICAgICAgICA6IGlcclxuICAgICAgICAgICksXHJcbiAgICAgICAgfTtcclxuICAgICAgfVxyXG4gICAgICByZXR1cm4geyBpdGVtczogWy4uLnN0YXRlLml0ZW1zLCB7IHByb2R1Y3Q6IGFjdGlvbi5wcm9kdWN0LCBxdWFudGl0eTogcXR5IH1dIH07XHJcbiAgICB9XHJcbiAgICBjYXNlIFwiUkVNT1ZFX09ORVwiOiB7XHJcbiAgICAgIHJldHVybiB7XHJcbiAgICAgICAgaXRlbXM6IHN0YXRlLml0ZW1zXHJcbiAgICAgICAgICAubWFwKChpKSA9PlxyXG4gICAgICAgICAgICBpLnByb2R1Y3QuaWQgPT09IGFjdGlvbi5wcm9kdWN0SWRcclxuICAgICAgICAgICAgICA/IHsgLi4uaSwgcXVhbnRpdHk6IGkucXVhbnRpdHkgLSAxIH1cclxuICAgICAgICAgICAgICA6IGlcclxuICAgICAgICAgIClcclxuICAgICAgICAgIC5maWx0ZXIoKGkpID0+IGkucXVhbnRpdHkgPiAwKSxcclxuICAgICAgfTtcclxuICAgIH1cclxuICAgIGNhc2UgXCJSRU1PVkVfQUxMXCI6XHJcbiAgICAgIHJldHVybiB7XHJcbiAgICAgICAgaXRlbXM6IHN0YXRlLml0ZW1zLmZpbHRlcigoaSkgPT4gaS5wcm9kdWN0LmlkICE9PSBhY3Rpb24ucHJvZHVjdElkKSxcclxuICAgICAgfTtcclxuICAgIGRlZmF1bHQ6XHJcbiAgICAgIHJldHVybiBzdGF0ZTtcclxuICB9XHJcbn1cclxuXHJcbmNvbnN0IENhcnRDb250ZXh0ID0gY3JlYXRlQ29udGV4dDx7XHJcbiAgaXRlbXM6IENhcnRJdGVtW107XHJcbiAgYWRkVG9DYXJ0OiAocHJvZHVjdDogUHJvZHVjdCwgcXVhbnRpdHk/OiBudW1iZXIpID0+IHZvaWQ7XHJcbiAgcmVtb3ZlT25lOiAocHJvZHVjdElkOiBzdHJpbmcpID0+IHZvaWQ7XHJcbiAgcmVtb3ZlQWxsOiAocHJvZHVjdElkOiBzdHJpbmcpID0+IHZvaWQ7XHJcbiAgdG90YWxJdGVtczogbnVtYmVyO1xyXG4gIHRvdGFsUHJpY2U6IG51bWJlcjtcclxufSB8IG51bGw+KG51bGwpO1xyXG5cclxuZXhwb3J0IGZ1bmN0aW9uIENhcnRQcm92aWRlcih7IGNoaWxkcmVuIH06IHsgY2hpbGRyZW46IFJlYWN0Tm9kZSB9KSB7XHJcbiAgY29uc3QgW3N0YXRlLCBkaXNwYXRjaF0gPSB1c2VSZWR1Y2VyKGNhcnRSZWR1Y2VyLCB7IGl0ZW1zOiBbXSB9KTtcclxuICBjb25zdCBhZGRUb0NhcnQgPSAocHJvZHVjdDogUHJvZHVjdCwgcXVhbnRpdHkgPSAxKSA9PlxyXG4gICAgZGlzcGF0Y2goeyB0eXBlOiBcIkFERFwiLCBwcm9kdWN0LCBxdWFudGl0eSB9KTtcclxuICBjb25zdCByZW1vdmVPbmUgPSAocHJvZHVjdElkOiBzdHJpbmcpID0+XHJcbiAgICBkaXNwYXRjaCh7IHR5cGU6IFwiUkVNT1ZFX09ORVwiLCBwcm9kdWN0SWQgfSk7XHJcbiAgY29uc3QgcmVtb3ZlQWxsID0gKHByb2R1Y3RJZDogc3RyaW5nKSA9PlxyXG4gICAgZGlzcGF0Y2goeyB0eXBlOiBcIlJFTU9WRV9BTExcIiwgcHJvZHVjdElkIH0pO1xyXG4gIGNvbnN0IHRvdGFsSXRlbXMgPSBzdGF0ZS5pdGVtcy5yZWR1Y2UoKHMsIGkpID0+IHMgKyBpLnF1YW50aXR5LCAwKTtcclxuICBjb25zdCB0b3RhbFByaWNlID0gc3RhdGUuaXRlbXMucmVkdWNlKFxyXG4gICAgKHMsIGkpID0+IHMgKyBpLnByb2R1Y3QucHJpY2UgKiBpLnF1YW50aXR5LFxyXG4gICAgMFxyXG4gICk7XHJcblxyXG4gIHJldHVybiAoXHJcbiAgICA8Q2FydENvbnRleHQuUHJvdmlkZXJcclxuICAgICAgdmFsdWU9e3tcclxuICAgICAgICBpdGVtczogc3RhdGUuaXRlbXMsXHJcbiAgICAgICAgYWRkVG9DYXJ0LFxyXG4gICAgICAgIHJlbW92ZU9uZSxcclxuICAgICAgICByZW1vdmVBbGwsXHJcbiAgICAgICAgdG90YWxJdGVtcyxcclxuICAgICAgICB0b3RhbFByaWNlLFxyXG4gICAgICB9fVxyXG4gICAgPlxyXG4gICAgICB7Y2hpbGRyZW59XHJcbiAgICA8L0NhcnRDb250ZXh0LlByb3ZpZGVyPlxyXG4gICk7XHJcbn1cclxuXHJcbmV4cG9ydCBmdW5jdGlvbiB1c2VDYXJ0KCkge1xyXG4gIGNvbnN0IGN0eCA9IHVzZUNvbnRleHQoQ2FydENvbnRleHQpO1xyXG4gIGlmICghY3R4KSB0aHJvdyBuZXcgRXJyb3IoXCJ1c2VDYXJ0IG11c3QgYmUgdXNlZCB3aXRoaW4gQ2FydFByb3ZpZGVyXCIpO1xyXG4gIHJldHVybiBjdHg7XHJcbn1cclxuIl0sIm5hbWVzIjpbIlJlYWN0IiwiY3JlYXRlQ29udGV4dCIsInVzZUNvbnRleHQiLCJ1c2VSZWR1Y2VyIiwiY2FydFJlZHVjZXIiLCJzdGF0ZSIsImFjdGlvbiIsInR5cGUiLCJleGlzdGluZyIsIml0ZW1zIiwiZmluZCIsImkiLCJwcm9kdWN0IiwiaWQiLCJxdHkiLCJxdWFudGl0eSIsIm1hcCIsInByb2R1Y3RJZCIsImZpbHRlciIsIkNhcnRDb250ZXh0IiwiQ2FydFByb3ZpZGVyIiwiY2hpbGRyZW4iLCJkaXNwYXRjaCIsImFkZFRvQ2FydCIsInJlbW92ZU9uZSIsInJlbW92ZUFsbCIsInRvdGFsSXRlbXMiLCJyZWR1Y2UiLCJzIiwidG90YWxQcmljZSIsInByaWNlIiwiUHJvdmlkZXIiLCJ2YWx1ZSIsInVzZUNhcnQiLCJjdHgiLCJFcnJvciJdLCJzb3VyY2VSb290IjoiIn0=\n//# sourceURL=webpack-internal:///./context/CartContext.tsx\n");
+
+/***/ }),
+
+/***/ "./pages/_app.tsx":
+/*!************************!*\
+  !*** ./pages/_app.tsx ***!
+  \************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (/* binding */ App)\n/* harmony export */ });\n/* harmony import */ var react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react/jsx-dev-runtime */ \"react/jsx-dev-runtime\");\n/* harmony import */ var react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var _context_CartContext__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @/context/CartContext */ \"./context/CartContext.tsx\");\n/* harmony import */ var _components_Navbar__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @/components/Navbar */ \"./components/Navbar.tsx\");\n/* harmony import */ var _styles_globals_css__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @/styles/globals.css */ \"./styles/globals.css\");\n/* harmony import */ var _styles_globals_css__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_styles_globals_css__WEBPACK_IMPORTED_MODULE_3__);\n\n\n\n\nfunction App({ Component, pageProps }) {\n    return /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_context_CartContext__WEBPACK_IMPORTED_MODULE_1__.CartProvider, {\n        children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(\"div\", {\n            className: \"min-h-screen flex flex-col\",\n            children: [\n                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_components_Navbar__WEBPACK_IMPORTED_MODULE_2__[\"default\"], {}, void 0, false, {\n                    fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\pages\\\\_app.tsx\",\n                    lineNumber: 10,\n                    columnNumber: 9\n                }, this),\n                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(\"main\", {\n                    className: \"flex-1\",\n                    children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(Component, {\n                        ...pageProps\n                    }, void 0, false, {\n                        fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\pages\\\\_app.tsx\",\n                        lineNumber: 12,\n                        columnNumber: 11\n                    }, this)\n                }, void 0, false, {\n                    fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\pages\\\\_app.tsx\",\n                    lineNumber: 11,\n                    columnNumber: 9\n                }, this)\n            ]\n        }, void 0, true, {\n            fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\pages\\\\_app.tsx\",\n            lineNumber: 9,\n            columnNumber: 7\n        }, this)\n    }, void 0, false, {\n        fileName: \"C:\\\\Users\\\\ACER\\\\OneDrive\\\\Desktop\\\\WorkSpace\\\\Nextjs\\\\ecommerce-pages\\\\pages\\\\_app.tsx\",\n        lineNumber: 8,\n        columnNumber: 5\n    }, this);\n}\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiLi9wYWdlcy9fYXBwLnRzeCIsIm1hcHBpbmdzIjoiOzs7Ozs7Ozs7OztBQUNxRDtBQUNaO0FBQ1g7QUFFZixTQUFTRSxJQUFJLEVBQUVDLFNBQVMsRUFBRUMsU0FBUyxFQUFZO0lBQzVELHFCQUNFLDhEQUFDSiw4REFBWUE7a0JBQ1gsNEVBQUNLO1lBQUlDLFdBQVU7OzhCQUNiLDhEQUFDTCwwREFBTUE7Ozs7OzhCQUNQLDhEQUFDTTtvQkFBS0QsV0FBVTs4QkFDZCw0RUFBQ0g7d0JBQVcsR0FBR0MsU0FBUzs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7OztBQUtsQyIsInNvdXJjZXMiOlsid2VicGFjazovL2Vjb21tZXJjZS1wYWdlcy8uL3BhZ2VzL19hcHAudHN4PzJmYmUiXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHR5cGUgeyBBcHBQcm9wcyB9IGZyb20gXCJuZXh0L2FwcFwiO1xyXG5pbXBvcnQgeyBDYXJ0UHJvdmlkZXIgfSBmcm9tIFwiQC9jb250ZXh0L0NhcnRDb250ZXh0XCI7XHJcbmltcG9ydCBOYXZiYXIgZnJvbSBcIkAvY29tcG9uZW50cy9OYXZiYXJcIjtcclxuaW1wb3J0IFwiQC9zdHlsZXMvZ2xvYmFscy5jc3NcIjtcclxuXHJcbmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEFwcCh7IENvbXBvbmVudCwgcGFnZVByb3BzIH06IEFwcFByb3BzKSB7XHJcbiAgcmV0dXJuIChcclxuICAgIDxDYXJ0UHJvdmlkZXI+XHJcbiAgICAgIDxkaXYgY2xhc3NOYW1lPVwibWluLWgtc2NyZWVuIGZsZXggZmxleC1jb2xcIj5cclxuICAgICAgICA8TmF2YmFyIC8+XHJcbiAgICAgICAgPG1haW4gY2xhc3NOYW1lPVwiZmxleC0xXCI+XHJcbiAgICAgICAgICA8Q29tcG9uZW50IHsuLi5wYWdlUHJvcHN9IC8+XHJcbiAgICAgICAgPC9tYWluPlxyXG4gICAgICA8L2Rpdj5cclxuICAgIDwvQ2FydFByb3ZpZGVyPlxyXG4gICk7XHJcbn1cclxuIl0sIm5hbWVzIjpbIkNhcnRQcm92aWRlciIsIk5hdmJhciIsIkFwcCIsIkNvbXBvbmVudCIsInBhZ2VQcm9wcyIsImRpdiIsImNsYXNzTmFtZSIsIm1haW4iXSwic291cmNlUm9vdCI6IiJ9\n//# sourceURL=webpack-internal:///./pages/_app.tsx\n");
+
+/***/ }),
+
+/***/ "./styles/globals.css":
+/*!****************************!*\
+  !*** ./styles/globals.css ***!
+  \****************************/
+/***/ (() => {
+
+
+
+/***/ }),
+
+/***/ "next/dist/compiled/next-server/pages.runtime.dev.js":
+/*!**********************************************************************!*\
+  !*** external "next/dist/compiled/next-server/pages.runtime.dev.js" ***!
+  \**********************************************************************/
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("next/dist/compiled/next-server/pages.runtime.dev.js");
+
+/***/ }),
+
+/***/ "react":
+/*!************************!*\
+  !*** external "react" ***!
+  \************************/
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("react");
+
+/***/ }),
+
+/***/ "react-dom":
+/*!****************************!*\
+  !*** external "react-dom" ***!
+  \****************************/
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("react-dom");
+
+/***/ }),
+
+/***/ "react/jsx-dev-runtime":
+/*!****************************************!*\
+  !*** external "react/jsx-dev-runtime" ***!
+  \****************************************/
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("react/jsx-dev-runtime");
+
+/***/ }),
+
+/***/ "react/jsx-runtime":
+/*!************************************!*\
+  !*** external "react/jsx-runtime" ***!
+  \************************************/
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("react/jsx-runtime");
+
+/***/ }),
+
+/***/ "fs":
+/*!*********************!*\
+  !*** external "fs" ***!
+  \*********************/
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("fs");
+
+/***/ }),
+
+/***/ "stream":
+/*!*************************!*\
+  !*** external "stream" ***!
+  \*************************/
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("stream");
+
+/***/ }),
+
+/***/ "zlib":
+/*!***********************!*\
+  !*** external "zlib" ***!
+  \***********************/
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("zlib");
+
+/***/ })
+
+};
+;
+
+// load runtime
+var __webpack_require__ = require("../webpack-runtime.js");
+__webpack_require__.C(exports);
+var __webpack_exec__ = (moduleId) => (__webpack_require__(__webpack_require__.s = moduleId))
+var __webpack_exports__ = __webpack_require__.X(0, ["vendor-chunks/next","vendor-chunks/@swc"], () => (__webpack_exec__("./pages/_app.tsx")));
+module.exports = __webpack_exports__;
+
+})();
